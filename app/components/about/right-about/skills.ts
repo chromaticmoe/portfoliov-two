@@ -57,7 +57,7 @@ const skills = [
     {
         id: 12,
         name: "MSSQL",
-        image: "https://thesvg.org/icons/mssql/default.svg"
+        image: "https://thesvg.org/icons/microsoft-sql-server/default.svg"
     },
     {
         id: 13,
