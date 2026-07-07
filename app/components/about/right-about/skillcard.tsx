@@ -28,7 +28,7 @@ const Skillcard: React.FC<SkillcardProps> = ({
                 rounded-lg 
                 border-2 
                 border-color-primary 
-                object-cover
+                overflow-hidden
                 hover:bg-color-bg-variant
                 transition-all
                 duration-300
@@ -38,7 +38,7 @@ const Skillcard: React.FC<SkillcardProps> = ({
                 w-14 
                 h-14">
             <Image 
-                className="md:mt-2"
+                className="md:mt-2 max-w-6 max-h-6 sm:max-w-10 sm:max-h-10 object-contain"
                 src={image}
                 alt={name}
                 width="40"

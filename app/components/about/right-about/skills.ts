@@ -1,83 +1,83 @@
 const skills = [
     {
         id: 1,
-        name: "HTML",
-        image: "/images/skillsimg/html.png"
+        name: "Angular",
+        image: "https://thesvg.org/icons/angular/default.svg"
     },
     {
         id: 2,
-        name: "CSS",
-        image: "/images/skillsimg/css.png"
+        name: "ReactJS",
+        image: "https://thesvg.org/icons/react/default.svg"
     },
     {
         id: 3,
-        name: "JavaScript",
-        image: "/images/skillsimg/js.png"
+        name: "NextJS",
+        image: "https://thesvg.org/icons/nextjs/default.svg"
     },
     {
         id: 4,
-        name: "TypeScript",
-        image: "/images/skillsimg/ts.png"
+        name: "Expo",
+        image: "https://thesvg.org/icons/expo/default.svg"
     },
     {
         id: 5,
-        name: "MongoDB",
-        image: "/images/skillsimg/mongodb.png"
+        name: "ExpressJS",
+        image: "https://thesvg.org/icons/express/default.svg"
     },
     {
         id: 6,
-        name: "ExpressJS",
-        image: "/images/skillsimg/expressjs.png"
+        name: "NodeJS",
+        image: "https://thesvg.org/icons/nodejs/default.svg"
     },
     {
         id: 7,
-        name: "ReactJS",
-        image: "/images/skillsimg/react.png"
+        name: "C#",
+        image: "https://thesvg.org/icons/csharp/default.svg"
     },
     {
         id: 8,
-        name: "NodeJS",
-        image: "/images/skillsimg/nodejs.png"
+        name: ".NET",
+        image: "https://thesvg.org/icons/dotnet/default.svg"
     },
     {
         id: 9,
-        name: "NextJS",
-        image: "/images/skillsimg/nextjs.png"
+        name: "MongoDB",
+        image: "https://thesvg.org/icons/mongodb/default.svg"
     },
     {
         id: 10,
-        name: "Tailwind",
-        image: "/images/skillsimg/tailwindcss.png"
+        name: "MySQL",
+        image: "https://thesvg.org/icons/mysql/default.svg"
     },
-        {
+    {
         id: 11,
-        name: "Prisma",
-        image: "/images/skillsimg/prisma.png"
+        name: "PostgreSQL",
+        image: "https://thesvg.org/icons/postgresql/default.svg"
     },
     {
         id: 12,
-        name: "MySQL",
-        image: "/images/skillsimg/mysql.png"
+        name: "MSSQL",
+        image: "https://thesvg.org/icons/microsoft-sql-server/default.svg"
     },
     {
         id: 13,
-        name: "PostgreSQL",
-        image: "/images/skillsimg/postgresql.png"
+        name: "Tailwind",
+        image: "https://thesvg.org/icons/tailwindcss/default.svg"
     },
     {
         id: 14,
-        name: "C++",
-        image: "/images/skillsimg/c++.png"
+        name: "Prisma",
+        image: "https://thesvg.org/icons/prisma/default.svg"
     },
     {
         id: 15,
-        name: "Java",
-        image: "/images/skillsimg/java.png"
+        name: "Azure",
+        image: "https://thesvg.org/icons/microsoft-azure/default.svg"
     },
     {
         id: 16,
-        name: "Git",
-        image: "/images/skillsimg/git.png"
+        name: "RxJS",
+        image: "https://thesvg.org/icons/rxjs/default.svg"
     },
 ]
 

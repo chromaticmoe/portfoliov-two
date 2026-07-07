@@ -15,8 +15,10 @@ const LeftAbout: React.FC = () => {
                 height={300}
                 width={300}
             />
-            <div className="text-white text-center leading-loose">
-            A dedicated programmer who spends his days coding and debugging. As someone who found passion for programming and software development, I&apos;ve been constantly striving to improve my skills and take on new and challenging projects. In my free time, I continue to study and pick-up new technologies, new skill sets, and new ways to tackle the daily challenges of being a programmer. I unwind by playing video games and reading books.
+            <div className="text-white text-center leading-loose space-y-4">
+            <p>I&apos;m a Software Engineer passionate about building modern, scalable, and user-focused software. My experience spans full-stack development, cloud technologies, DevOps, automation, software architecture, and CI/CD, with a strong focus on delivering reliable solutions that scale. Most recently, I served as a Lead Engineer, guiding technical decisions, and contributing to the successful delivery of enterprise-grade applications.</p>
+            <p>I embrace AI as a practical engineering tool to accelerate development, automation, and explore better solutions to complex problems. To stay current in a fast-moving industry, I continuously invest time in learning emerging technologies, experimenting with new frameworks, and building personal projects that challenge my skills and expand my perspective.</p>
+            <p>Outside of software engineering, I enjoy reading, playing video games, and transforming &quot;what if&quot; ideas into products that people can use and enjoy.</p>
             </div>
         </motion.div>
      );
